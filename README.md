@@ -27,6 +27,32 @@ My goal is simple: turn difficult technical ideas into working, testable project
 | [CLAUDSH](https://github.com/badreddine023/CLAUDSH) | An electronic Quran project with Arabic and English content and information analysis. |
 | [Phi Chain Website](https://github.com/badreddine023/phichain.github.io) | The public website for the Phi Chain project. |
 
+## Featured project showcase
+
+### Phi-Chain
+
+**Architecture:** A Python blockchain prototype with blocks, transactions, validation, bounded local consensus, wallet and validator data, deployment tools, tests, and GitHub Actions CI/CD.
+
+**Key challenge:** Keep the experimental protocol understandable and testable while protecting chain integrity, validating transactions, and keeping deployment behavior safe.
+
+### Decentralized Internet Protocol
+
+**Architecture:** A content-addressed storage prototype designed around decentralized data references instead of one central storage location.
+
+**Key challenge:** Make data discoverable and verifiable across a distributed system while keeping the design simple enough to extend and test.
+
+### Lightning Bolt Network
+
+**Architecture:** A runnable reference flow for a self-sovereign information network, with separate protocol ideas and implementation steps that can evolve over time.
+
+**Key challenge:** Explore resilient network communication and user ownership without hiding the system’s trust, routing, and failure assumptions.
+
+### AI-Driven Solutions
+
+**Architecture:** A collection of Python and automation experiments for analytics, optimization, security, and AI-assisted workflows.
+
+**Key challenge:** Turn AI ideas into repeatable engineering tools with clear inputs, useful outputs, and responsible handling of errors and sensitive data.
+
 ## Achievements
 
 - Built and tested a bounded local blockchain MVP for Phi-Chain.
