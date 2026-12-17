@@ -1,0 +1,16 @@
+flowchart LR
+    Client[Client or Application]
+    Protocol[Open Protocol Layer]
+    Content[Content Addressing]
+    Storage[Distributed Storage Nodes]
+    Verify[Hash and Integrity Verification]
+    Network[Resilient Information Network]
+    AI[AI and Analytics Tools]
+
+    Client --> Protocol
+    Protocol --> Content
+    Content --> Storage
+    Storage --> Verify
+    Verify --> Network
+    AI -. analyzes .-> Content
+    AI -. monitors .-> Network

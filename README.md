@@ -35,6 +35,8 @@ My goal is simple: turn difficult technical ideas into working, testable project
 
 **Key challenge:** Keep the experimental protocol understandable and testable while protecting chain integrity, validating transactions, and keeping deployment behavior safe.
 
+![Phi-Chain architecture](assets/phi-chain-architecture.png)
+
 ### Decentralized Internet Protocol
 
 **Architecture:** A content-addressed storage prototype designed around decentralized data references instead of one central storage location.
@@ -46,6 +48,8 @@ My goal is simple: turn difficult technical ideas into working, testable project
 **Architecture:** A runnable reference flow for a self-sovereign information network, with separate protocol ideas and implementation steps that can evolve over time.
 
 **Key challenge:** Explore resilient network communication and user ownership without hiding the system’s trust, routing, and failure assumptions.
+
+![Decentralized network architecture](assets/decentralized-network-architecture.png)
 
 ### AI-Driven Solutions
 

@@ -1,0 +1,18 @@
+flowchart LR
+    User[User or Client]
+    Wallet[Wallet and Transactions]
+    API[Wallet API]
+    Validator[Validator Nodes]
+    Consensus[Bounded Local Consensus]
+    Chain[Block and Chain Validation]
+    State[Blockchain State]
+    CI[CI/CD and Security Checks]
+
+    User --> API
+    API --> Wallet
+    Wallet --> Validator
+    Validator --> Consensus
+    Consensus --> Chain
+    Chain --> State
+    CI -. validates .-> Chain
+    CI -. scans .-> API
