@@ -1,37 +1,61 @@
 # Baha Badreddine
 
-## Blockchain, AI, and Decentralized Systems Engineer
+## Blockchain, AI, and decentralized systems engineer
 
-I design and prototype systems at the intersection of blockchain infrastructure, artificial intelligence, distributed networks, and developer tooling. My work combines practical software engineering with research-oriented experimentation in decentralized protocols and information systems.
+I build practical software and research prototypes for blockchain networks, decentralized internet systems, artificial intelligence, and developer tools.
 
-## Focus areas
+My goal is simple: turn difficult technical ideas into working, testable projects.
 
-- Blockchain and distributed-system architecture
-- Decentralized internet and network protocols
-- Python, TypeScript, JavaScript, and Rust development
-- AI-assisted engineering, analytics, and automation
-- Cryptography, smart contracts, and developer tools
+## What I work on
+
+- Blockchain and distributed systems
+- Decentralized internet and content-addressed storage
+- AI-assisted engineering and automation
+- Cryptography and secure software design
+- Python, TypeScript, JavaScript, and Rust
+- Developer documentation, testing, and CI/CD
 
 ## Selected projects
 
-| Project | Summary |
+| Project | What it does |
 | --- | --- |
-| [Φ-Chain](https://github.com/badreddine023/phi-chain) | Experimental blockchain architecture built around Fibonacci mathematics and the Golden Ratio. |
-| [Lightning Bolt Network](https://github.com/badreddine023/Lightning-Bolt-Network) | A conceptual framework for a resilient, self-sovereign information fabric. |
-| [Decentralized Internet Protocol](https://github.com/badreddine023/Decentralized-Internet-Protocol) | Research and prototype work for decentralized internet architecture. |
-| [AI-Driven Solutions](https://github.com/badreddine023/AI-Driven-Solutions) | Experiments in AI-driven analytics, optimization, and security. |
-| [CLAUDSH](https://github.com/badreddine023/CLAUDSH) | An electronic Quran project combining Arabic/English content with information-theoretic analysis. |
+| [Phi-Chain](https://github.com/badreddine023/phi-chain) | A blockchain prototype exploring Fibonacci mathematics, Golden Ratio systems, validation, and local consensus. |
+| [Decentralized Internet Protocol](https://github.com/badreddine023/Decentralized-Internet-Protocol) | A prototype for decentralized internet architecture and content-addressed storage. |
+| [Lightning Bolt Network](https://github.com/badreddine023/Lightning-Bolt-Network) | A reference project for a resilient and self-sovereign information network. |
+| [AI-Driven Solutions](https://github.com/badreddine023/AI-Driven-Solutions) | Experiments in AI, analytics, automation, optimization, and security. |
 | [Fibo-badreddine](https://github.com/badreddine023/Fibo-badreddine) | A research concept connecting Fibonacci systems, mapping, and symbiotic AI. |
+| [CLAUDSH](https://github.com/badreddine023/CLAUDSH) | An electronic Quran project with Arabic and English content and information analysis. |
+| [Phi Chain Website](https://github.com/badreddine023/phichain.github.io) | The public website for the Phi Chain project. |
+
+## Achievements
+
+- Built and tested a bounded local blockchain MVP for Phi-Chain.
+- Developed working prototypes for decentralized storage and decentralized internet concepts.
+- Created a runnable reference flow for the Lightning Bolt Network project.
+- Added professional documentation and README files across the main project repositories.
+- Added CI/CD for Phi-Chain with Python 3.11, 3.12, and 3.13 validation.
+- Added automated tests, compilation checks, coverage, dependency auditing, CodeQL, Dependabot, and release workflows.
+- Pinned GitHub Actions to immutable commit SHAs to improve supply-chain security.
+- Performed a repository-wide security and lint audit and fixed the permissive mainnet startup-script permission issue reported by Bandit.
+- Organized active projects and archived duplicate repositories to make the account easier to understand.
 
 ## Technology
 
-`Python` · `TypeScript` · `JavaScript` · `Rust` · `Blockchain` · `Distributed Systems` · `AI/ML` · `Cryptography` · `Smart Contracts`
+`Python` · `TypeScript` · `JavaScript` · `Rust` · `Blockchain` · `Distributed Systems` · `AI/ML` · `Cryptography` · `Smart Contracts` · `GitHub Actions`
+
+## Current focus
+
+I am continuing to improve Phi-Chain and related decentralized-system projects with cleaner code, stronger tests, safer deployment practices, and clearer documentation.
+
+## Licensing
+
+Licensing is defined separately for each repository. Please read the `LICENSE` file in a project before reusing its code.
+
+GitHub currently does not show an SPDX license for the repositories listed above. This profile does not grant permission to reuse code from those repositories. I will add a clear license to each project when its ownership and release terms are decided.
 
 ## Contact
 
-I am open to technically challenging collaborations and engineering opportunities in decentralized systems, AI, and protocol development.
-
 - [GitHub](https://github.com/badreddine023)
-- [WhatsApp](https://wa.me/212666080062)
-- [Telegram](https://t.me/freeseek)
 - [Email](mailto:badreddinbaha@gmail.com)
+- [Telegram](https://t.me/freeseek)
+- [WhatsApp](https://wa.me/212666080062)
